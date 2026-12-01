@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import {months,url} from '../lib/routes';
+---
+<Base title="Learn systems engineering"><section class="hero"><p class="eyebrow">Open curriculum / 10 months</p><h1>Understand the machine. Build what matters.</h1><p>A practical engineering apprenticeship from Unix fundamentals to distributed systems. Learn by reading, experimenting, debugging and building.</p><a class="button" href={url('roadmap/')}>Explore the curriculum →</a></section><section><h2>Ten months. Forty weeks. 240 lessons.</h2><div class="grid">{months.map((m,i)=><article class="card"><small>MONTH {String(i+1).padStart(2,'0')}</small><h2>{m}</h2><a href={url('roadmap/#month-'+(i+1))}>Explore module →</a></article>)}</div></section></Base>

@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import {getCollection,render} from 'astro:content';const entries=await getCollection('library');const docs=await Promise.all(entries.map(async entry=>({entry,...await render(entry)})));
+---
+<Base title="Library"><p class="eyebrow">Reference collection</p><h1>Books & resources</h1><p>Official reading links, research papers, courses and tools.</p>{docs.map(({entry,Content})=><section class="prose" data-pagefind-body><details><summary>{entry.id}</summary><Content/></details></section>)}</Base>

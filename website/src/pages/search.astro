@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import {url} from '../lib/routes';
+---
+<Base title="Search"><h1>Search the academy</h1><div id="search">Search requires the production build.</div><link rel="stylesheet" href={url('pagefind/pagefind-ui.css')}/><script is:inline src={url('pagefind/pagefind-ui.js')}></script><script is:inline>if(window.PagefindUI)new window.PagefindUI({element:'#search',showSubResults:true});</script></Base>

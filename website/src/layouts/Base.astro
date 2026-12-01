@@ -1,0 +1,6 @@
+---
+import '../styles/global.css';
+import {url} from '../lib/routes';
+const {title='Engineering Academy'}=Astro.props;
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title} · Engineering Academy</title><script is:inline>try{document.documentElement.dataset.theme=localStorage.getItem('academy-theme')|| (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script></head><body><a class="skip" href="#main">Skip to content</a><header><nav><a class="brand" href={url()}>ENGINEERING<span> / ACADEMY</span></a><div class="navlinks"><a href={url('roadmap/')}>Roadmap</a><a href={url('library/')}>Library</a><a href={url('videos/')}>Videos</a><a href={url('search/')}>Search</a><button id="theme" aria-label="Toggle color theme">◐</button></div></nav></header><main id="main"><slot/></main><footer>Learn deeply. Build deliberately. <a href="https://github.com/dawitlabs/Senior-Engineering-roadmap-">Source on GitHub</a></footer><script>document.querySelector('#theme')?.addEventListener('click',()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('academy-theme',t)}catch{}});</script></body></html>

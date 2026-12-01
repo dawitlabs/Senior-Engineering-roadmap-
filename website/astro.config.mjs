@@ -1,0 +1,2 @@
+import { defineConfig } from 'astro/config';
+export default defineConfig({site:'https://dawitlabs.github.io',base:'/Senior-Engineering-roadmap-/',output:'static',markdown:{shikiConfig:{theme:'github-dark'}}});
