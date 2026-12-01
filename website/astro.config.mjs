@@ -1,2 +1,2 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({site:'https://dawitlabs.github.io',base:'/Senior-Engineering-roadmap-/',output:'static',markdown:{shikiConfig:{theme:'github-dark'}}});
+export default defineConfig({site:process.env.VERCEL_URL ? 'https://'+process.env.VERCEL_URL : 'https://dawitlabs.github.io',base:process.env.VERCEL ? '/' : '/Senior-Engineering-roadmap-/',output:'static',markdown:{shikiConfig:{theme:'github-dark'}}});
