@@ -1,0 +1,11 @@
+# Resources
+
+- https://ysap.sh — Unix and Bash
+- https://missing.csail.mit.edu/ — tooling
+- https://beej.us/guide/ — C and networking
+- https://pages.cs.wisc.edu/~remzi/OSTEP/ — operating systems
+- https://www.nand2tetris.org/ — architecture
+- https://craftinginterpreters.com/ — compilers
+- https://pdos.csail.mit.edu/6.824/ — distributed systems
+
+Read local manual pages and upstream source. Verify version-specific details.
