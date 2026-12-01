@@ -9,3 +9,10 @@
 - https://pdos.csail.mit.edu/6.824/ — distributed systems
 
 Read local manual pages and upstream source. Verify version-specific details.
+
+## Expanded resource library
+
+- [Courses, books, videos and labs](resources/LEARNING-LIBRARY.md)
+- [Engineering toolbox](resources/TOOLS.md)
+- [Reading and research papers](resources/READING-AND-PAPERS.md)
+- [Daily study method](resources/STUDY-METHOD.md)
