@@ -1,0 +1,26 @@
+# Engineering resource library
+
+Use primary resources first; optional material is for deeper investigation. Do not attempt every full course in ten months. YouTube search links are explicitly labeled and are discovery links, not verified individual videos.
+
+| Month | Primary reading/course | Video study (YouTube) | Practice |
+|---|---|---|---|
+| 1 | [YSAP](https://ysap.sh), [Bash manual](https://www.gnu.org/software/bash/manual/), [MIT Missing Semester](https://missing.csail.mit.edu/) | [Dave Eddy Bash videos — search](https://www.youtube.com/results?search_query=Dave+Eddy+You+Suck+at+Programming+Bash), [Missing Semester lectures — search](https://www.youtube.com/results?search_query=MIT+Missing+Semester+shell+tools) | [ShellCheck](https://www.shellcheck.net/), [Bats](https://github.com/bats-core/bats-core) |
+| 2 | [Beej C](https://beej.us/guide/bgc/), [Nand2Tetris](https://www.nand2tetris.org/), [Berkeley CS61C](https://cs61c.org/) | [CS50 C lecture](https://www.youtube.com/watch?v=89cbCbWrM4U), [Ben Eater CPU series — search](https://www.youtube.com/results?search_query=Ben+Eater+8+bit+computer), [CMU 15-213 — search](https://www.youtube.com/results?search_query=CMU+15-213+computer+systems+lectures) | [Compiler Explorer](https://godbolt.org/), [GDB manual](https://sourceware.org/gdb/documentation/) |
+| 3 | [Open Data Structures](https://opendatastructures.org/), [Jeff Erickson algorithms](https://jeffe.cs.illinois.edu/book/) | [MIT 6.006 — search](https://www.youtube.com/results?search_query=MIT+6.006+algorithms+lectures) | [CSES](https://cses.fi/problemset/) |
+| 4 | [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/), [Linux man-pages](https://man7.org/linux/man-pages/), [Linux kernel labs](https://linux-kernel-labs.github.io/) | [MIT xv6 lectures — search](https://www.youtube.com/results?search_query=MIT+6.S081+operating+systems+lectures), [Core Dumped OS — search](https://www.youtube.com/results?search_query=Core+Dumped+operating+systems) | [xv6 source](https://github.com/mit-pdos/xv6-riscv) |
+| 5 | [Beej networking](https://beej.us/guide/bgnet/), [Stanford CS144](https://cs144.github.io/), [TCP RFC](https://www.rfc-editor.org/rfc/rfc9293), [HTTP RFC](https://www.rfc-editor.org/rfc/rfc9110) | [CS144 networking — search](https://www.youtube.com/results?search_query=Stanford+CS144+networking+lectures), [Hussein Nasser networking — search](https://www.youtube.com/results?search_query=Hussein+Nasser+TCP+networking) | [Wireshark docs](https://www.wireshark.org/docs/) |
+| 6 | [CMU 15-445](https://15445.courses.cs.cmu.edu/fall2024/), [SQLite architecture](https://www.sqlite.org/arch.html), [Database tutorial](https://cstack.github.io/db_tutorial/) | [CMU database lectures Fall 2024](https://www.youtube.com/playlist?list=PLSE8ODhjZXjYDBpQnSymaectKjxCy6BYq) | [BusTub](https://github.com/cmu-db/bustub) |
+| 7 | [Little Book of Semaphores](https://greenteapress.com/wp/semaphores/), [Brendan Gregg](https://www.brendangregg.com/), [ThreadSanitizer](https://clang.llvm.org/docs/ThreadSanitizer.html) | [Brendan Gregg performance lectures — search](https://www.youtube.com/results?search_query=Brendan+Gregg+Linux+performance), [CppCon concurrency — search](https://www.youtube.com/results?search_query=CppCon+concurrency+atomics+memory+model) | [hyperfine](https://github.com/sharkdp/hyperfine), [Valgrind](https://valgrind.org/docs/manual/) |
+| 8 | [Crafting Interpreters](https://craftinginterpreters.com/), [LLVM tutorial](https://llvm.org/docs/tutorial/) | [Stanford CS143 compilers — search](https://www.youtube.com/results?search_query=Stanford+CS143+compilers+lectures) | Build lexer, parser, interpreter and VM |
+| 9 | [MIT distributed systems](https://pdos.csail.mit.edu/6.824/), [Raft](https://raft.github.io/), [OWASP](https://owasp.org/) | [MIT 6.824 Spring 2020](https://www.youtube.com/playlist?list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB), [Martin Kleppmann distributed systems — search](https://www.youtube.com/results?search_query=Martin+Kleppmann+distributed+systems+lectures) | [Jepsen analyses](https://jepsen.io/analyses) |
+| 10 | [Architecture of Open Source Applications](https://aosabook.org/), [Git source](https://github.com/git/git), [Redis source](https://github.com/redis/redis), [Linux source](https://github.com/torvalds/linux), [Zig source](https://github.com/ziglang/zig) | [Linux Foundation kernel talks — search](https://www.youtube.com/results?search_query=Linux+Foundation+kernel+development+talks), [Papers We Love — search](https://www.youtube.com/results?search_query=Papers+We+Love+systems) | Reproduce an issue, write a regression test, submit a patch |
+
+## Study method
+Watch 20–40 minutes, pause and predict, reproduce the demonstration, change an assumption, then write a short explanation. Prefer building to passive viewing. Download notes when connectivity is limited, where licensing permits. Course editions may differ; use matching labs and lectures. Individual resource URLs have not all been independently opened.
+
+## Further reading
+- [Teach Yourself CS](https://teachyourselfcs.com/)
+- [OSSU](https://github.com/ossu/computer-science)
+- [Papers We Love](https://github.com/papers-we-love/papers-we-love)
+- [Free programming books](https://github.com/EbookFoundation/free-programming-books)
+- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x)
