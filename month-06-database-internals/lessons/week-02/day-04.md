@@ -1,0 +1,57 @@
+# Month 6, week 2, day 4 — Indexes
+
+## Today's objective
+Test splits, duplicate policy, range scans and invariants.
+
+## Technical foundation
+B-tree nodes trade fanout for fewer page reads; splits preserve ordering.
+
+This is the week's central mental model. Distinguish the abstraction from its implementation and identify the assumptions under which the statement holds. Do not assume that a successful demonstration establishes correctness for every input.
+
+## Required reading and tools
+binary search, page cache. Read the matching chapter from the monthly resources before implementing.
+
+Consult the [monthly resources](../../../resources/README.md) and [learning library](../../../../resources/LEARNING-LIBRARY.md). Record the exact section, tool version and source revision used.
+
+## Three-hour session
+- 36 minutes: read and explain the relevant concept.
+- 27 minutes: inspect documentation or source code and identify an invariant.
+- 72 minutes: Test splits, duplicate policy, range scans and invariants.
+- 27 minutes: test, debug or measure the result.
+- 18 minutes: recall without notes and record evidence.
+
+## Practical procedure
+Create a table of normal, boundary and invalid cases. Reproduce one failure, minimize it, inspect state using the appropriate debugger, fix the root cause and rerun the full suite.
+
+### Weekly implementation context
+Implement a small B-tree index.
+
+### Verification requirements
+Test splits, duplicate policy, range scans and invariants.
+
+Use a disposable workspace and synthetic inputs. Avoid production data, privileged operations and destructive commands unless explicitly necessary and understood. Record expected versus observed results; do not invent output.
+
+## Questions for active recall
+1. Explain today's objective without repeating the documentation verbatim.
+2. What state or invariant is central to the weekly mental model?
+3. Give a concrete input that challenges your implementation or experiment.
+4. Which observation would falsify your explanation?
+5. What would you change if the workload or constraints changed?
+
+## Deliverables
+- A dated note with predictions, actual results and corrected misconceptions.
+- Source or experiment commands, plus exact reproduction steps.
+- Tests or observations covering a normal and a boundary case.
+- A short explanation of one design tradeoff and one unresolved question.
+
+## Completion gate
+Demonstrate the objective independently and explain the evidence. If blocked, record the blocker and retry a smaller experiment before advancing.
+
+## Personal notes (fill in after practice)
+- Date and duration:
+- Reading completed:
+- Commands / commit:
+- Expected result:
+- Actual result:
+- Mistake and correction:
+- Next action:

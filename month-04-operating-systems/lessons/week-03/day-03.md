@@ -1,0 +1,57 @@
+# Month 4, week 3, day 3 — IPC and files
+
+## Today's objective
+Build a two-process pipeline with correct EOF behavior.
+
+## Technical foundation
+Pipes, sockets and shared memory have different synchronization and lifetime rules.
+
+This is the week's central mental model. Distinguish the abstraction from its implementation and identify the assumptions under which the statement holds. Do not assume that a successful demonstration establishes correctness for every input.
+
+## Required reading and tools
+pipe, dup2, close, poll. Read the matching chapter from the monthly resources before implementing.
+
+Consult the [monthly resources](../../../resources/README.md) and [learning library](../../../../resources/LEARNING-LIBRARY.md). Record the exact section, tool version and source revision used.
+
+## Three-hour session
+- 36 minutes: read and explain the relevant concept.
+- 27 minutes: inspect documentation or source code and identify an invariant.
+- 72 minutes: Build a two-process pipeline with correct EOF behavior.
+- 27 minutes: test, debug or measure the result.
+- 18 minutes: recall without notes and record evidence.
+
+## Practical procedure
+Write an interface and invariants before implementation. Start with the smallest working case, then add validation and error handling. Keep the implementation independent of unrelated features. Write tests alongside the code.
+
+### Weekly implementation context
+Build a two-process pipeline with correct EOF behavior.
+
+### Verification requirements
+Test large input, early reader exit and descriptor leaks.
+
+Use a disposable workspace and synthetic inputs. Avoid production data, privileged operations and destructive commands unless explicitly necessary and understood. Record expected versus observed results; do not invent output.
+
+## Questions for active recall
+1. Explain today's objective without repeating the documentation verbatim.
+2. What state or invariant is central to the weekly mental model?
+3. Give a concrete input that challenges your implementation or experiment.
+4. Which observation would falsify your explanation?
+5. What would you change if the workload or constraints changed?
+
+## Deliverables
+- A dated note with predictions, actual results and corrected misconceptions.
+- Source or experiment commands, plus exact reproduction steps.
+- Tests or observations covering a normal and a boundary case.
+- A short explanation of one design tradeoff and one unresolved question.
+
+## Completion gate
+Demonstrate the objective independently and explain the evidence. If blocked, record the blocker and retry a smaller experiment before advancing.
+
+## Personal notes (fill in after practice)
+- Date and duration:
+- Reading completed:
+- Commands / commit:
+- Expected result:
+- Actual result:
+- Mistake and correction:
+- Next action:
